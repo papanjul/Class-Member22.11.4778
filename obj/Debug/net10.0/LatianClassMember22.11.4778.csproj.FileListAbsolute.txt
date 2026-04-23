@@ -1,0 +1,14 @@
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\obj\Debug\net10.0\LatianClassMember22.11.4778.GeneratedMSBuildEditorConfig.editorconfig
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\obj\Debug\net10.0\LatianClassMember22.11.4778.AssemblyInfoInputs.cache
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\obj\Debug\net10.0\LatianClassMember22.11.4778.AssemblyInfo.cs
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\obj\Debug\net10.0\LatianClassMember22.11.4778.csproj.CoreCompileInputs.cache
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\bin\Debug\net10.0\LatianClassMember22.11.4778.exe
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\bin\Debug\net10.0\LatianClassMember22.11.4778.deps.json
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\bin\Debug\net10.0\LatianClassMember22.11.4778.runtimeconfig.json
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\bin\Debug\net10.0\LatianClassMember22.11.4778.dll
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\bin\Debug\net10.0\LatianClassMember22.11.4778.pdb
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\obj\Debug\net10.0\LatianClassMember22.11.4778.dll
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\obj\Debug\net10.0\refint\LatianClassMember22.11.4778.dll
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\obj\Debug\net10.0\LatianClassMember22.11.4778.pdb
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\obj\Debug\net10.0\LatianClassMember22.11.4778.genruntimeconfig.cache
+E:\College\Pemrograman\LatianClassMember22.11.4778\LatianClassMember22.11.4778\LatianClassMember22.11.4778\obj\Debug\net10.0\ref\LatianClassMember22.11.4778.dll

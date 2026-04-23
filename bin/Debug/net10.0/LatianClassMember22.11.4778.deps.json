@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LatianClassMember22.11.4778/1.0.0": {
+        "runtime": {
+          "LatianClassMember22.11.4778.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LatianClassMember22.11.4778/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
